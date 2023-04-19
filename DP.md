@@ -41,7 +41,7 @@ test
 ### 要点
 test
 ### 例題
-- [ ] [ALDS_10_C - 最長共通部分列](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_10_C&lang=ja)　基本問題です。
+- [x] [ALDS_10_C - 最長共通部分列](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_10_C&lang=ja)　基本問題です。
 
 ## 最長増加部分列（LIS）
 ### 要点
