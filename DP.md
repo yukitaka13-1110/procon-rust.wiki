@@ -23,7 +23,8 @@
 
 ## ナップザック問題（2次元DP）
 ### 要点
-test
+選ぶ場合の式と選ばない場合の式を理解する。２変数をどう配置するかも肝。
+
 ### 例題
 - [x] [ALDS_10_A - フィボナッチ数](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_10_A&lang=ja)　超基本。「DP とは何か」を感じることができます。
 - [x] [DPL_1_B - 0,1ナップザック問題](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DPL_1_B&lang=ja)　基本問題です。
@@ -39,7 +40,9 @@ test
 
 ## 最長共通部分列（LCS）
 ### 要点
-test
+それまでに何回同じ文字列が出現したかをDPで保持して足していく。
+最終的に dp[s.len()-1][t.len()-1]が答え
+
 ### 例題
 - [x] [ALDS_10_C - 最長共通部分列](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=ALDS1_10_C&lang=ja)　基本問題です。
 
