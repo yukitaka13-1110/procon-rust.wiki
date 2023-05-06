@@ -48,9 +48,12 @@
 
 ## 最長増加部分列（LIS）
 ### 要点
-test
+単調増加である区間の最長長さを求める問題
+
 ### 例題
-- [ ] test
+- [ ] [AtCoder Beginner Contest 006 D - トランプ挿入ソート](https://atcoder.jp/contests/abc006/tasks/abc006_4)
+- [ ] [AtCoder Beginner Contest 038 D - プレゼント](https://atcoder.jp/contests/abc038/tasks/abc038_d)
+- [ ] [AtCoder Grand Contest 024 B - Backfront](https://atcoder.jp/contests/agc024/tasks/agc024_b)
 
 ## 区間DP
 ### 要点
