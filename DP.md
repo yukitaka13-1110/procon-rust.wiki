@@ -53,8 +53,8 @@
 [参考](https://blog.hamayanhamayan.com/entry/2017/04/26/151849)
 
 ### 例題
-- [ ] [AtCoder Beginner Contest 006 D - トランプ挿入ソート](https://atcoder.jp/contests/abc006/tasks/abc006_4)
-- [ ] [AtCoder Beginner Contest 038 D - プレゼント](https://atcoder.jp/contests/abc038/tasks/abc038_d)
+- [x] [AtCoder Beginner Contest 006 D - トランプ挿入ソート](https://atcoder.jp/contests/abc006/tasks/abc006_4)
+- [x] [AtCoder Beginner Contest 038 D - プレゼント](https://atcoder.jp/contests/abc038/tasks/abc038_d)
 - [ ] [AtCoder Grand Contest 024 B - Backfront](https://atcoder.jp/contests/agc024/tasks/agc024_b)
 
 ## 区間DP
