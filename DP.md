@@ -7,6 +7,7 @@
 - [典型的な DP (動的計画法) のパターンを整理 Part 1 ～ ナップサック DP 編 ～](https://qiita.com/drken/items/a5e6fe22863b7992efdb)
 - [区間 DP を勉強してみた - Kutimoti の競プロメモ](http://kutimoti.hatenablog.com/entry/2018/03/10/220819)
 -　[ビット演算 (bit 演算) の使い方を総特集！ 〜 マスクビットから bit DP まで 〜　の　11 章](https://qiita.com/drken/items/7c6ff2aa4d8fce1c9361#11-bit-dp)
+- [競技プログラミングにおける最長部分増加列問題まとめ](https://blog.hamayanhamayan.com/entry/2017/04/26/151849)
 
 <br><br>
 
@@ -48,7 +49,8 @@
 
 ## 最長増加部分列（LIS）
 ### 要点
-単調増加である区間の最長長さを求める問題
+単調増加である区間の最長長さを求める問題<br>
+[参考](https://blog.hamayanhamayan.com/entry/2017/04/26/151849)
 
 ### 例題
 - [ ] [AtCoder Beginner Contest 006 D - トランプ挿入ソート](https://atcoder.jp/contests/abc006/tasks/abc006_4)
