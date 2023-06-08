@@ -87,6 +87,7 @@ test
 上の桁から順に処理した結果を DP で保持して解く
 
 ### 例題
+- [x] [AtCoder Beginner Contest 135 D - Digits Parade](https://atcoder.jp/contests/abc135/tasks/abc135_d)
 - [ ] [AtCoder Beginner Contest 077 D - Small Multiple](https://atcoder.jp/contests/abc077/tasks/arc084_b)
 　  
   
