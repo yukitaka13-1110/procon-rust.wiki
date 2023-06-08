@@ -84,9 +84,10 @@ test
 
 ## 桁DP
 ### 要点
-test
+上の桁から順に処理した結果を DP で保持して解く
+
 ### 例題
-- [ ] test
+- [ ] [AtCoder Beginner Contest 077 D - Small Multiple](https://atcoder.jp/contests/abc077/tasks/arc084_b)
 　  
   
   
